@@ -41,7 +41,19 @@ My cyberdeck configuration for running high-stakes gigs:
 
 ---
 
-### `◈ 03 // BRAINDANCE_&_DIRECTIVES`
+### `◈ 03 // VERIFIED_CLEARANCES (CERTIFICATIONS)`
+
+Orbital cloud & database clearances verified by **Microsoft** & **Google**:
+
+| `▸ ISSUER` | `▸ CLEARANCE_BADGE` | `▸ CREDENTIAL` |
+| :--- | :--- | :--- |
+| **Microsoft** | ![Azure Developer Associate](https://img.shields.io/badge/Microsoft_Certified-Azure_Developer_Associate-0D0D14?style=flat-square&logo=microsoftazure&logoColor=00F0FF) | **Azure Developer Associate** |
+| **Microsoft** | ![Azure Cosmos DB Developer Specialty](https://img.shields.io/badge/Microsoft_Certified-Azure_Cosmos_DB_Specialty-0D0D14?style=flat-square&logo=microsoftazure&logoColor=FCEE09) | **Azure Cosmos DB Developer Specialty** |
+| **Google Cloud** | ![Google Cloud Associate](https://img.shields.io/badge/Google_Cloud_Certified-Associate_Cloud_Engineer-0D0D14?style=flat-square&logo=googlecloud&logoColor=FF003C) | **Associate Cloud Engineer** |
+
+---
+
+### `◈ 04 // BRAINDANCE_&_DIRECTIVES`
 
 | `▸ NEURAL_INTERESTS` | `▸ OFF-DUTY_BDs (RPG GAMING)` |
 | :--- | :--- |
@@ -54,7 +66,7 @@ My cyberdeck configuration for running high-stakes gigs:
 
 ---
 
-### `◈ 04 // NCPD_SCANNER_&_TELEMETRY`
+### `◈ 05 // NCPD_SCANNER_&_TELEMETRY`
 
 <div align="center">
 
@@ -69,7 +81,7 @@ My cyberdeck configuration for running high-stakes gigs:
 
 ---
 
-### `◈ 05 // PING_MY_HOLOPHONE`
+### `◈ 06 // PING_MY_HOLOPHONE`
 
 <div align="center">
 
