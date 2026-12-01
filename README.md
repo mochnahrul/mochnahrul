@@ -6,9 +6,9 @@
 
 <br/>
 
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-00F0FF?style=for-the-badge&logo=matrix&logoColor=0D0D14&labelColor=0D0D14)
-![Class](https://img.shields.io/badge/CLASS-NETRUNNER-FCEE09?style=for-the-badge&logo=cyberdefenders&logoColor=0D0D14&labelColor=0D0D14)
-![Corp](https://img.shields.io/badge/CREW-DEVDAT_AI-FF003C?style=for-the-badge&logo=terminal&logoColor=FFFFFF&labelColor=0D0D14)
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_GIGS-00F0FF?style=for-the-badge&logo=matrix&logoColor=0D0D14&labelColor=0D0D14)
+![Class](https://img.shields.io/badge/CLASS-BACKEND_NETRUNNER-FCEE09?style=for-the-badge&logo=cyberdefenders&logoColor=0D0D14&labelColor=0D0D14)
+![Corp](https://img.shields.io/badge/CREW-DEVDAT.AI-FF003C?style=for-the-badge&logo=terminal&logoColor=FFFFFF&labelColor=0D0D14)
 
 </div>
 
@@ -20,10 +20,11 @@
 
 | `▸ PARAMETER` | `▸ DATA_STREAM` |
 | :--- | :--- |
-| **Handle** | **Nahrul** (`@mochnahrul`) |
-| **Role** | **Software Engineer** @ **DevDat AI** |
-| **Specialty** | Full-Stack Engineering · AI & Neural Daemons · Cloud Uplinks |
-| **Current Directive** | Chroming up my stack, breaching production ICE & shipping **preem** software |
+| **Handle** | **Mochamad Nahrul** (`@mochnahrul`) |
+| **Role** | **Backend Engineer** @ **DevDat.ai** *(2 Years Experience)* |
+| **Specialty** | **Python** (`FastAPI` & `Flask`) · Event-Driven Pipelines · Cloud Architecture (**Azure** & **GCP**) |
+| **Day-to-Day Gigs** | Building **preem** APIs, event-driven pipelines (`Redis`, `Celery`, `Kafka`, `Airflow`), and integrating ML models into reliable services |
+| **Current Directive** | Chroming up my stack & **open to new software engineering opportunities** |
 
 ---
 
@@ -33,23 +34,22 @@ My cyberdeck configuration for running high-stakes gigs:
 
 | `▸ SLOT` | `▸ INSTALLED_CHROME` |
 | :--- | :--- |
-| **Core Protocols** | ![Python](https://img.shields.io/badge/Python-0D0D14?style=flat-square&logo=python&logoColor=FCEE09) ![JavaScript](https://img.shields.io/badge/JavaScript-0D0D14?style=flat-square&logo=javascript&logoColor=FCEE09) |
-| **Holoprojector UI** | ![React](https://img.shields.io/badge/React_JS-0D0D14?style=flat-square&logo=react&logoColor=00F0FF) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0D0D14?style=flat-square&logo=tailwindcss&logoColor=00F0FF) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0D0D14?style=flat-square&logo=bootstrap&logoColor=00F0FF) ![Webpack](https://img.shields.io/badge/Webpack-0D0D14?style=flat-square&logo=webpack&logoColor=00F0FF) |
-| **Net Architecture** | ![FastAPI](https://img.shields.io/badge/FastAPI-0D0D14?style=flat-square&logo=fastapi&logoColor=00F0FF) ![Flask](https://img.shields.io/badge/Flask-0D0D14?style=flat-square&logo=flask&logoColor=FCEE09) ![Express.js](https://img.shields.io/badge/Express_JS-0D0D14?style=flat-square&logo=express&logoColor=FCEE09) ![Node.js](https://img.shields.io/badge/Node_JS-0D0D14?style=flat-square&logo=nodedotjs&logoColor=00F0FF) |
-| **Orbital Uplinks** | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0D0D14?style=flat-square&logo=googlecloud&logoColor=FF003C) ![Azure](https://img.shields.io/badge/Microsoft_Azure-0D0D14?style=flat-square&logo=microsoftazure&logoColor=00F0FF) |
-| **Neural Daemon** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-0D0D14?style=flat-square&logo=tensorflow&logoColor=FF003C) |
+| **Backend & Data** | ![Python](https://img.shields.io/badge/Python-0D0D14?style=flat-square&logo=python&logoColor=FCEE09) ![FastAPI](https://img.shields.io/badge/FastAPI-0D0D14?style=flat-square&logo=fastapi&logoColor=00F0FF) ![Flask](https://img.shields.io/badge/Flask-0D0D14?style=flat-square&logo=flask&logoColor=FCEE09) ![Redis](https://img.shields.io/badge/Redis-0D0D14?style=flat-square&logo=redis&logoColor=FF003C) ![Celery](https://img.shields.io/badge/Celery-0D0D14?style=flat-square&logo=celery&logoColor=00F0FF) ![Kafka](https://img.shields.io/badge/Kafka-0D0D14?style=flat-square&logo=apachekafka&logoColor=FCEE09) ![Airflow](https://img.shields.io/badge/Airflow-0D0D14?style=flat-square&logo=apacheairflow&logoColor=00F0FF) |
+| **Cloud Uplinks** | ![Azure](https://img.shields.io/badge/Azure-0D0D14?style=flat-square&logo=microsoftazure&logoColor=00F0FF) ![GCP](https://img.shields.io/badge/GCP-0D0D14?style=flat-square&logo=googlecloud&logoColor=FF003C) |
+| **Frontend UI** | ![React](https://img.shields.io/badge/React-0D0D14?style=flat-square&logo=react&logoColor=00F0FF) ![JavaScript](https://img.shields.io/badge/JavaScript-0D0D14?style=flat-square&logo=javascript&logoColor=FCEE09) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D0D14?style=flat-square&logo=tailwindcss&logoColor=00F0FF) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0D0D14?style=flat-square&logo=bootstrap&logoColor=00F0FF) ![Webpack](https://img.shields.io/badge/Webpack-0D0D14?style=flat-square&logo=webpack&logoColor=00F0FF) |
+| **AI & ML** | ![OpenAI](https://img.shields.io/badge/OpenAI-0D0D14?style=flat-square&logo=openai&logoColor=00F0FF) ![LangChain](https://img.shields.io/badge/LangChain-0D0D14?style=flat-square&logo=langchain&logoColor=FCEE09) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0D0D14?style=flat-square&logo=tensorflow&logoColor=FF003C) |
 
 ---
 
 ### `◈ 03 // VERIFIED_CLEARANCES (CERTIFICATIONS)`
 
-Orbital cloud & database clearances verified by **Microsoft** & **Google**:
+Orbital cloud & database clearances verified by **Microsoft** & **Google Cloud**:
 
-| `▸ ISSUER` | `▸ CLEARANCE_BADGE` | `▸ CREDENTIAL` |
-| :--- | :--- | :--- |
-| **Microsoft** | ![Azure Developer Associate](https://img.shields.io/badge/Microsoft_Certified-Azure_Developer_Associate-0D0D14?style=flat-square&logo=microsoftazure&logoColor=00F0FF) | **Azure Developer Associate** |
-| **Microsoft** | ![Azure Cosmos DB Developer Specialty](https://img.shields.io/badge/Microsoft_Certified-Azure_Cosmos_DB_Specialty-0D0D14?style=flat-square&logo=microsoftazure&logoColor=FCEE09) | **Azure Cosmos DB Developer Specialty** |
-| **Google Cloud** | ![Google Cloud Associate](https://img.shields.io/badge/Google_Cloud_Certified-Associate_Cloud_Engineer-0D0D14?style=flat-square&logo=googlecloud&logoColor=FF003C) | **Associate Cloud Engineer** |
+| `▸ ISSUER` | `▸ CODE` | `▸ CLEARANCE_BADGE` | `▸ CREDENTIAL` |
+| :--- | :--- | :--- | :--- |
+| **Microsoft** | `AZ-204` | ![Azure Developer Associate](https://img.shields.io/badge/Microsoft_Certified-AZ--204-0D0D14?style=flat-square&logo=microsoftazure&logoColor=00F0FF) | **Azure Developer Associate** |
+| **Microsoft** | `DP-420` | ![Azure Cosmos DB Developer Specialty](https://img.shields.io/badge/Microsoft_Certified-DP--420-0D0D14?style=flat-square&logo=microsoftazure&logoColor=FCEE09) | **Azure Cosmos DB Developer Specialty** |
+| **Google Cloud** | `GCP-ACE` | ![Google Cloud Associate](https://img.shields.io/badge/Google_Cloud-GCP--ACE-0D0D14?style=flat-square&logo=googlecloud&logoColor=FF003C) | **Associate Cloud Engineer** |
 
 ---
 
@@ -57,8 +57,8 @@ Orbital cloud & database clearances verified by **Microsoft** & **Google**:
 
 | `▸ NEURAL_INTERESTS` | `▸ OFF-DUTY_BDs (RPG GAMING)` |
 | :--- | :--- |
-| ▸ Breaching the frontier of **AI technologies** | ▸ **Cyberpunk 2077** *(Night City)* |
-| ▸ Upgrading chrome with **nova** tools & frameworks | ▸ **The Witcher 3** *(CDPR Legacy)* |
+| ▸ Breaching the frontier of **AI & ML engineering** | ▸ **Cyberpunk 2077** *(Night City)* |
+| ▸ Upgrading chrome with **nova** backend & cloud tools | ▸ **The Witcher 3** *(CDPR Legacy)* |
 | ▸ Vibing to **anime, RPGs & Cyberpunk lore** | ▸ **Elden Ring** *(Lands Between)* |
 | ▸ Still wanna stay at your house, **choom** 🌙 | ▸ **Mass Effect** *(Normandy Sector)* |
 | | ▸ **Kingdom Come: Deliverance** *(Bohemia)* |
@@ -70,8 +70,8 @@ Orbital cloud & database clearances verified by **Microsoft** & **Google**:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mochnahrul&show_icons=true&hide_border=true&bg_color=0D0D14&title_color=FCEE09&icon_color=00F0FF&text_color=E2E8F0&ring_color=FF003C&rank_icon=github" alt="Nahrul's GitHub Stats" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mochnahrul&layout=compact&hide_border=true&bg_color=0D0D14&title_color=FCEE09&text_color=E2E8F0" alt="Top Languages" height="175" />
+<img src="https://github-stats-extended.vercel.app/api?username=mochnahrul&show_icons=true&hide_border=true&bg_color=0D0D14&title_color=FCEE09&icon_color=00F0FF&text_color=E2E8F0&ring_color=FF003C&rank_icon=github" alt="Nahrul's GitHub Stats" height="175" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mochnahrul&layout=compact&hide_border=true&bg_color=0D0D14&title_color=FCEE09&text_color=E2E8F0" alt="Top Languages" height="175" />
 
 <br/>
 
@@ -85,13 +85,14 @@ Orbital cloud & database clearances verified by **Microsoft** & **Google**:
 
 <div align="center">
 
-Got a **preem** gig, wanna talk tech, or need a reliable netrunner on your crew? Hit my holo:
+Got a **preem** gig, wanna talk tech, or need a reliable backend netrunner on your crew? Hit my holo:
 
 <br/>
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@MOCH__NAHRUL-FF003C?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=0D0D14)](https://instagram.com/moch_nahrul)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-MOCHNAHRUL-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0D0D14&labelColor=0D0D14)](https://linkedin.com/in/mochnahrul)
 [![GitHub](https://img.shields.io/badge/GITHUB-MOCHNAHRUL-FCEE09?style=for-the-badge&logo=github&logoColor=0D0D14&labelColor=0D0D14)](https://github.com/mochnahrul)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@MOCH__NAHRUL-FF003C?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=0D0D14)](https://instagram.com/moch_nahrul)
+[![Email](https://img.shields.io/badge/EMAIL-MOCHNAHRUL.WD@GMAIL.COM-00F0FF?style=for-the-badge&logo=gmail&logoColor=0D0D14&labelColor=0D0D14)](mailto:mochnahrul.wd@gmail.com)
 
 <br/><br/>
 
